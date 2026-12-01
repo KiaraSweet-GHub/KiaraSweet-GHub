@@ -1,8 +1,19 @@
-## Hi there 👋
+## Hi, I am Kiara
+I am training to be a data analyst following a series of online courses. 
 
+### Featured Projects
+On their way :)
+
+### Tools I use
+- Microsoft Visual Studios
+- Excel
+- MySQL
+
+#### Contact
+Email:
+
+LinkedIn:
 <!--
-**KiaraSweet-GHub/KiaraSweet-GHub** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
 Here are some ideas to get you started:
 
 - 🔭 I’m currently working on ...
